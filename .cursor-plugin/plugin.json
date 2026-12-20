@@ -1,0 +1,19 @@
+{
+  "name": "lexnode",
+  "displayName": "LexNode",
+  "version": "1.0.0",
+  "description": "Read Brazilian court records, publications and case law, and follow cases through your LexNode account.",
+  "author": {
+    "name": "OG Sistemas",
+    "email": "contato@lexnode.com.br"
+  },
+  "homepage": "https://www.lexnode.com.br/docs/agentes",
+  "repository": "https://github.com/oc-garcia/lexnode-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["lexnode", "legal", "brazil", "court-records", "case-law", "mcp"],
+  "category": "integrations",
+  "tags": ["legal", "brazil", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
